@@ -11,6 +11,7 @@ single, shareable record of what shipped and when.
 ## Releases
 
 <!-- releases-index -->
+- [v2026.12.18](releases/v2026.12.18.md)
 - [v2026.12.17-3](releases/v2026.12.17-3.md)
 - [v2026.12.17-2](releases/v2026.12.17-2.md)
 - [v2026.12.17](releases/v2026.12.17.md)
